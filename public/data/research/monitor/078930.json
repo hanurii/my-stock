@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-11-30T13:01:36.289+09:00",
+  "last_checked": "2026-11-30T21:58:56.272+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 2.56,
-      "display": "2.56배",
+      "value": 2.8,
+      "display": "2.80배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 92.45,
-      "display": "92.45$",
+      "value": 92.03,
+      "display": "92.03$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -77,21 +77,11 @@
     {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 3건 (관찰 신호 2건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
-    {
-      "keyword": "두바이유 하락",
-      "date": "2026-11-26",
-      "title": "두바이유 30달러대로 하락｜퍼가기 - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ZkJFdEFEVDFUbk9qNjJ0d3ZTQXI2ZW9CN3pHYWVvV0J2YmhROUxGbDdwY2NaTFd6ekRGNGhzZFhKbU9BZ0ZEWjVoaGlzSUNjNEI1TUxvajI3cHR0YWVEYnRrZTI2MHdZWHpZWnFnY3ZUQm11UDRiX0dKRTlidw?oc=5",
-      "severity": "warn",
-      "signals": [
-        "하락"
-      ]
-    },
     {
       "keyword": "정제마진 하락",
       "date": "2026-11-25",
@@ -106,7 +96,7 @@
       "keyword": "GS칼텍스 적자",
       "date": "2026-11-26",
       "title": "GS칼텍스, 2.7조 석화 공장 적자···‘美 주주 설득·구조조정’ 이중고 - 뉴스프리존",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LbEVXM1dpUEZrUkhqUTczOFdETmxJdjk4VGtfQ210bWx3bDJ2eHdNaVR6ZzVZTmg2V0xlRUdJUWEwYjdzUnNJWENESDFGX3hDdVRadktUMWJrRldieEFHSXZaX0xPei1FdHU2czE2MkpPMVFEVURr0gF3QVVfeXFMTUtsRVczV2lQRmtSSGpRNzM4V0RObEl2OThUa19DbXRtbHdsMnZ4d01pVHpnNVlOaDZXTGVFR0lRYTBiN3NSc0lYQ0RIMUZfeEN1VFp2S1QxYmtGV2J4QUdJdlpfTE96LUV0dTZzMTYySk8xUURVRGs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFTFdCakhrX2UwRXVFOU9MOVZQb21YQ2RDVTczN3kzMjBVMkMzeEpILTg1WlBZVjE0NXlqQmF0ZkJCeGJFVmZ1OE5oZDNwbl9lM2pHU2FBcmFUWjI2S2dMRnhnbUI5bU9lYVhGQk9nVzRMZU3SAXdBVV95cUxNS2xFVzNXaVBGa1JIalE3MzhXRE5sSXY5OFRrX0NtdG1sd2wydnh3TWlUemc1WU5oNldMZUVHSVFhMGI3c1JzSVhDREgxRl94Q3VUWnZLVDFia0ZXYnhBR0l2Wl9MT3otRXR1NnMxNjJKTzFRRFVEaw?oc=5",
       "severity": "info",
       "signals": []
     }
@@ -117,7 +107,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 91.79 USD (2026-11-30, 7일 평균 92.45)",
+      "label": "Brent 원유 종가 88.87 USD (2026-11-30, 7일 평균 92.03)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
