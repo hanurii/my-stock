@@ -1,13 +1,13 @@
 {
   "code": "000660",
   "name": "SK하이닉스",
-  "last_checked": "2026-12-01T07:03:56.254+09:00",
+  "last_checked": "2026-12-01T20:30:56.531+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 7.54,
-      "display": "7.54배",
+      "value": 7.69,
+      "display": "7.69배",
       "threshold": "8배 돌파",
       "hit": false,
       "tone": "warn"
@@ -24,17 +24,17 @@
     {
       "id": "affiliate_ratio",
       "label": "계열사 거래 매출 비율 (1년)",
-      "value": 7.161,
-      "display": "7.161%",
+      "value": 6.711,
+      "display": "6.711%",
       "threshold": "매출의 7% 초과",
-      "hit": true,
-      "tone": "bad"
+      "hit": false,
+      "tone": "warn"
     },
     {
       "id": "affiliate_yoy_pp",
       "label": "계열사 거래 비율 YoY 변화",
-      "value": 3.864,
-      "display": "3.86%p",
+      "value": 3.414,
+      "display": "3.41%p",
       "threshold": "+2%p 이상 급증",
       "hit": true,
       "tone": "bad"
@@ -72,19 +72,19 @@
       "severity": "warn",
       "type": "pbr",
       "title": "PBR 임계 근접",
-      "message": "현재 7.54배 (임계 8배 돌파)"
+      "message": "현재 7.69배 (임계 8배 돌파)"
     },
     {
-      "severity": "bad",
+      "severity": "warn",
       "type": "affiliate_ratio",
-      "title": "계열사 거래 매출 비율 (1년) 매출의 7% 초과",
-      "message": "현재 7.161% — 매도 트리거 도달"
+      "title": "계열사 거래 매출 비율 (1년) 임계 근접",
+      "message": "현재 6.711% (임계 매출의 7% 초과)"
     },
     {
       "severity": "bad",
       "type": "affiliate_yoy_pp",
       "title": "계열사 거래 비율 YoY 변화 +2%p 이상 급증",
-      "message": "현재 3.86%p — 매도 트리거 도달"
+      "message": "현재 3.41%p — 매도 트리거 도달"
     }
   ],
   "news_hits": [],
@@ -98,7 +98,7 @@
       "ref": "DART 20260814003509"
     },
     {
-      "label": "계열사 거래 비율 (365일 누적, 8건)",
+      "label": "계열사 거래 비율 (365일 누적, 7건)",
       "ref": "DART 특수관계인내부거래·출자계열사거래 20261006000253, 20260727000169, 20260727000166 외"
     },
     {
