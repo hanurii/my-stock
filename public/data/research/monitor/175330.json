@@ -1,13 +1,13 @@
 {
   "code": "175330",
   "name": "JB금융지주",
-  "last_checked": "2026-12-02T09:34:32.824+09:00",
+  "last_checked": "2026-12-02T15:39:49.780+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 0.75,
-      "display": "0.75배",
+      "value": 0.74,
+      "display": "0.74배",
       "threshold": "1.1배 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "pbr_premium_pp",
       "label": "지방지주 평균 대비 PBR 프리미엄",
-      "value": 0.39,
-      "display": "0.390pp",
+      "value": 0.38,
+      "display": "0.380pp",
       "threshold": "+0.50pp 이상",
       "hit": false,
       "tone": "good"
@@ -24,8 +24,8 @@
     {
       "id": "foreign_ratio",
       "label": "외국인 지분율",
-      "value": 33.93,
-      "display": "33.93%",
+      "value": 34,
+      "display": "34%",
       "threshold": "25% 이하",
       "hit": false,
       "tone": "good"
@@ -138,8 +138,34 @@
     {
       "keyword": "지방은행 부실",
       "date": "2026-11-26",
+      "title": "은행 부실채권 18.7조원…개인사업자·지방은행 건전성 악화 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91My1nTE1HRUx2Um5GQWlHT3R2ZUtzbFdoVTdHNTR2LWFmcU1fbW5JZ3pETk1ITnFVV25zMFRROExFSXFoT2JSRmR2RllJMFBzR0VhUzJXSWtqRHlUcGd3N1Rn?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-11-26",
       "title": "지방은행 건전성 '빨간불'…부실채권비율 시중은행 3배 - 프라임경제",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oTnRqYU5seHAwOEVPb2ZNN1ZjdEs5XzM4U05lcDFKSERma3lOMmM2UkYzTFpiTU05azAxSXhFYmxSVGVneS1tdmFvVHpEOHNBZDV4YmpjejRCZWkzZS1pWEF1djhMOUd4U1BMSzYxZnVwQQ?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-11-25",
+      "title": "은행 부실채권비율 0.62%로 소폭 하락···지방은행은 1.15% - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zaU10UThsR0toSjl3eW5Zem1OdGNxdTN4NkI3am1yZVEtV3ZvRkpUUGt1cmVLZldoVXpfSE9TUWF1RlY3YU5IUV9SdFpLYjU2TDZ6aUNTU3BJenVMM3QyanJqMDhoaGxVY1E?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-11-26",
+      "title": "은행 부실채권비율 0.62%…개인사업자·지방은행은 상승 - 코리아리포트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdko5TzhacUpDejJRZHZvX3c3bUVvd2JBa3Y1M3dNR05jVVZYdHFmaUdxbUtfbENLRzRKQmF0SWhMVTMyeG5RVkJNUjdYTGg2RktiRXR3ZEU0ejRVYVRxUmZ4RWxqWmQtQXVSUkVlUjA?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -153,17 +179,9 @@
     },
     {
       "keyword": "지방은행 부실",
-      "date": "2026-11-26",
-      "title": "은행 부실채권비율 0.62%…개인사업자·지방은행은 상승 - 코리아리포트",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdko5TzhacUpDejJRZHZvX3c3bUVvd2JBa3Y1M3dNR05jVVZYdHFmaUdxbUtfbENLRzRKQmF0SWhMVTMyeG5RVkJNUjdYTGg2RktiRXR3ZEU0ejRVYVRxUmZ4RWxqWmQtQXVSUkVlUjA?oc=5",
-      "severity": "info",
-      "signals": []
-    },
-    {
-      "keyword": "지방은행 부실",
       "date": "2026-11-28",
       "title": "개인사업자·신용대출 부실채권비율 12년 만에 최고…지방은행 5곳 충당금 100% 밑돌아 - CEO저널",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0UnBCTWFUSWFmdnM0eXk0YWU1ZG80cVY1bGN6WXFPQ2h5VDNvc2V4MUx1MW9xQ09QM0FybVhxZV92LXh3R3lmY1VpQTNmbkM2QjJ1WExFYkZuM01XOC1XSTJ3d2tPd9IBa0FVX3lxTE1vZ3pIdE0zT01jSWRIQjhFdXZLZG9VZXNibDhncm4tdjBJenpFMXVQdkNhUHduVVY1TFpDVGlLeVFfaWplRVRoV19mOENKSHFpNjFsdUVkQksyN25hTkxSYng1TExPZ05uZHg0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uNDZoMEhoQkc3Wkx2Wm9hTl9uM1h5UkJGWlhEV0NEV2RKMUJGVDZvbW5RRGcwLXpsLWZla29hOTVkVkEydWp2SkhfRjRvMnB4b0Y1RVU3UFRMamJYX1d6Xy1VVEM1ZjjSAWtBVV95cUxNb2d6SHRNM09NY0lkSEI4RXV2S2RvVWVzYmw4Z3JuLXYwSXp6RTF1UHZDYVB3blVWNUxaQ1RpS3lRX2lqZUVUaFdfZjhDSkhxaTYxbHVFZEJLMjduYU5MUmJ4NUxMT2dObmR4NA?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -175,26 +193,6 @@
       "severity": "bad",
       "signals": [
         "급락"
-      ]
-    },
-    {
-      "keyword": "지방은행 부실",
-      "date": "2026-11-25",
-      "title": "은행 부실채권비율 0.62%로 하락…개인사업자·지방은행은 상승 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pZHp4eHZnRW1fcXdyb3N3U1RsRHNkYy1vaTl3M2VwZjVFeGpfVlU0QXV2dXYtYkcxUm40U1FqWnJqaWV1cDA2WUF2VVczTGI5QXNMclFRV3BYUFBUZzN2TGZON2VuUWoyRWNEOTZLS19EQlk?oc=5",
-      "severity": "warn",
-      "signals": [
-        "하락"
-      ]
-    },
-    {
-      "keyword": "지방은행 부실",
-      "date": "2026-11-25",
-      "title": "은행권 부실채권비율 소폭 하락에도…개인사업자·지방은행 건전성 '빨간불' - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MeWJ2al94OW1nWkJrTHNRSjNGUEV3R2toYjVtR05ieDNaMUVLNU9sTnZCb1k5Q1VBVC1YQmNVaVVnaGItT0JRbjV5eFpkQjJweTQ1R0VVcEVmUXhJQTZHNg?oc=5",
-      "severity": "warn",
-      "signals": [
-        "하락"
       ]
     }
   ],
