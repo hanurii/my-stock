@@ -1,7 +1,7 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-04T07:03:13.978+09:00",
+  "last_checked": "2026-12-04T12:56:59.152+09:00",
   "metrics": [
     {
       "id": "per",
@@ -15,20 +15,20 @@
     {
       "id": "dividend_yield",
       "label": "배당수익률",
-      "value": 3.92,
-      "display": "3.92%",
+      "value": 3.63,
+      "display": "3.63%",
       "threshold": "3.5% 이하",
       "hit": false,
-      "tone": "good"
+      "tone": "warn"
     },
     {
       "id": "price_high",
       "label": "주가",
-      "value": 76500,
-      "display": "76,500원",
+      "value": 82700,
+      "display": "82,700원",
       "threshold": "85,000원+ 돌파",
       "hit": false,
-      "tone": "good"
+      "tone": "warn"
     },
     {
       "id": "separate_net_loss",
@@ -60,14 +60,26 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 93.91,
-      "display": "93.91$",
+      "value": 94.04,
+      "display": "94.04$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
     }
   ],
   "alerts": [
+    {
+      "severity": "warn",
+      "type": "dividend_yield",
+      "title": "배당수익률 임계 근접",
+      "message": "현재 3.63% (임계 3.5% 이하)"
+    },
+    {
+      "severity": "warn",
+      "type": "price_high",
+      "title": "주가 임계 근접",
+      "message": "현재 82,700원 (임계 85,000원+ 돌파)"
+    },
     {
       "severity": "warn",
       "type": "separate_net_loss",
@@ -97,7 +109,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 90.11 USD (2026-12-03, 7일 평균 93.91)",
+      "label": "Brent 원유 종가 89.48 USD (2026-12-04, 7일 평균 94.04)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
