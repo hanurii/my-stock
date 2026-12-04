@@ -1,7 +1,7 @@
 {
   "code": "105560",
   "name": "KB금융",
-  "last_checked": "2026-12-04T20:30:01.492+09:00",
+  "last_checked": "2026-12-05T02:47:33.929+09:00",
   "metrics": [
     {
       "id": "pbr",
@@ -33,11 +33,11 @@
     {
       "id": "foreign_net_buy_4w",
       "label": "최근 20거래일 외국인 순매수",
-      "value": -68789,
-      "display": "-7만주",
+      "value": 317105,
+      "display": "32만주",
       "threshold": "순매도 전환",
-      "hit": true,
-      "tone": "bad"
+      "hit": false,
+      "tone": "good"
     },
     {
       "id": "dividend_qoq_change",
@@ -103,12 +103,6 @@
     },
     {
       "severity": "bad",
-      "type": "foreign_net_buy_4w",
-      "title": "최근 20거래일 외국인 순매수 순매도 전환",
-      "message": "현재 -7만주 — 매도 트리거 도달"
-    },
-    {
-      "severity": "bad",
       "type": "dividend_qoq_change",
       "title": "분기배당 QoQ 변화율 동결 또는 감소",
       "message": "현재 -47.4% — 매도 트리거 도달"
@@ -125,7 +119,7 @@
       "keyword": "KB증권 부실",
       "date": "2026-12-03",
       "title": "신한투자증권, 키움 이어 'KB증권에도 완패' 책임론 확산…'직접 현지 실사하고도 부실 파악 못 해' - 더퍼블릭",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqTFhJczRsa2dkY29HYUcwTXNMeWRwY2otTW5oXzQtVzdVdnRlWGNZN2FKQ2lRWEFocG1vUTFvcHNFbEd2U1JrOGUyV3dld3BkWGNoWjJ0aVpQWDNRd3NZWnd3NmFLVEJmT01F0gFvQVVfeXFMUHU2WGd0UHBta1F2bGxIam9wSWZYR3d3Zk5jdmRGbFFkZVd5NmtRaFJHZTh2R3c4OVczbHlMVjBrNDhXNmhrdGFjb21IVW1YNEdCaG9lRzZMeVpIMElGWXRRSFZpUnI0Q3JwUnppRkpJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1NlhndFBwbWtRdmxsSGpvcElmWEd3d2ZOY3ZkRmxRZGVXeTZrUWhSR2U4dkd3ODlXM2x5TFYwazQ4VzZoa3RhY29tSFVtWDRHQmhvZUc2THlaSDBJRll0UUhWaVJyNENycFJ6aUZKSdIBb0FVX3lxTFB1NlhndFBwbWtRdmxsSGpvcElmWEd3d2ZOY3ZkRmxRZGVXeTZrUWhSR2U4dkd3ODlXM2x5TFYwazQ4VzZoa3RhY29tSFVtWDRHQmhvZUc2THlaSDBJRll0UUhWaVJyNENycFJ6aUZKSQ?oc=5",
       "severity": "info",
       "signals": []
     }
@@ -149,7 +143,7 @@
     },
     {
       "label": "외국인 순매수 누적 (20일)",
-      "ref": "네이버 dealTrendInfos / history 2026-12-03"
+      "ref": "네이버 dealTrendInfos / history 2026-12-04"
     },
     {
       "label": "최근 분기 순이익 (2026-H1)",
