@@ -1,16 +1,16 @@
 {
   "code": "000660",
   "name": "SK하이닉스",
-  "last_checked": "2026-12-04T15:25:15.480+09:00",
+  "last_checked": "2026-12-04T20:27:08.289+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 8.04,
-      "display": "8.04배",
+      "value": 7.7,
+      "display": "7.70배",
       "threshold": "8배 돌파",
-      "hit": true,
-      "tone": "bad"
+      "hit": false,
+      "tone": "warn"
     },
     {
       "id": "op_margin",
@@ -69,10 +69,10 @@
   ],
   "alerts": [
     {
-      "severity": "bad",
+      "severity": "warn",
       "type": "pbr",
-      "title": "PBR 8배 돌파",
-      "message": "현재 8.04배 — 매도 트리거 도달"
+      "title": "PBR 임계 근접",
+      "message": "현재 7.70배 (임계 8배 돌파)"
     },
     {
       "severity": "warn",
