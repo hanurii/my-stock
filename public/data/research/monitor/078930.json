@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-08T07:37:52.268+09:00",
+  "last_checked": "2026-12-08T17:03:27.863+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 3.32,
-      "display": "3.32배",
+      "value": 3.33,
+      "display": "3.33배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -15,11 +15,11 @@
     {
       "id": "dividend_yield",
       "label": "배당수익률",
-      "value": 3.75,
-      "display": "3.75%",
+      "value": 3.37,
+      "display": "3.37%",
       "threshold": "3.5% 이하",
-      "hit": false,
-      "tone": "good"
+      "hit": true,
+      "tone": "bad"
     },
     {
       "id": "price_high",
@@ -60,14 +60,20 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 93.6,
-      "display": "93.60$",
+      "value": 92.97,
+      "display": "92.97$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
     }
   ],
   "alerts": [
+    {
+      "severity": "bad",
+      "type": "dividend_yield",
+      "title": "배당수익률 3.5% 이하",
+      "message": "현재 3.37% — 매도 트리거 도달"
+    },
     {
       "severity": "bad",
       "type": "price_high",
@@ -83,7 +89,7 @@
     {
       "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 8건 (부정 시그널 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 7건 (부정 시그널 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -118,14 +124,6 @@
     },
     {
       "keyword": "이란 미국 합의",
-      "date": "2026-12-07",
-      "title": "미국 셧다운 시한 임박…“이란전 예산 최대쟁점, 합의시간 부족” - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2dEpEcGRGR0tjSTVSczJsS0tfMURqVHpUOFBLNFhpb0hRdGxLbHRiX3Fpd2VQVzBiUzVLdDJ3SktQY0Y5ckQ2alpIcFp6cnpyUzdwYXU4aHNseWc?oc=5",
-      "severity": "info",
-      "signals": []
-    },
-    {
-      "keyword": "이란 미국 합의",
       "date": "2026-12-02",
       "title": "트럼프 “이란과 더는 합의 불필요”…이란 “궁지에 몰린 건 미국” - 경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XVlZFUU84OHJBcWhkR09CY3hzWmZWSW1DSGk0cUd3T3ZqaXJKbV9wcnBzdlpVTHBDbkFHR0pKNFZpMWJCV2RGMDFPQlJtbE1YWWcyVUxVMHBFd9IBX0FVX3lxTE5uWmFGeXBxSjR2Nzl1VDBoa3lRanhUWThpbG02cDRtbmlpd1lWNE5QU0RZZW4xTWVlM19JM25CeTV2akxncHNFZkZKTU9LbWMtMjFiYm4xUi1XYjdYSHg0?oc=5",
@@ -142,9 +140,9 @@
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-06",
-      "title": "뉴욕증시, 중동 긴장 완화·기술주 강 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnV2NCOXZ0NmVrZ2dpdmNtRmthNndvX0NINXREYTlneVZ1bjY5T2ZIVVgwbW93WkJmOE1LbXhYOGd3UU9CZjEzY3YzUHdLVlpQdnRlMUhsWFNBYV9wWVRaNU9qeXBWZTI0?oc=5",
+      "date": "2026-12-05",
+      "title": "아시아증시, 중동 긴장 완화⋯日 닛케 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14VG9IOXRpMXhZbG1MdERLQVZ6cHphZ0hRNGlTTDdlamhjdEFXNGZQMW9uZVR6LTY4TkNQQjlyODBoVVNBaEJFWEZOMm4wZ1NoMEdrVEMwTFowUE9WdHRWZnRrSnN0eGRu?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -163,7 +161,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 89.44 USD (2026-12-07, 7일 평균 93.6)",
+      "label": "Brent 원유 종가 90.54 USD (2026-12-08, 7일 평균 92.97)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
