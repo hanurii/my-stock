@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-10T04:33:44.281+09:00",
+  "last_checked": "2026-12-10T08:59:27.685+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 3.3,
-      "display": "3.30배",
+      "value": 3.29,
+      "display": "3.29배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "dividend_yield",
       "label": "배당수익률",
-      "value": 3.28,
-      "display": "3.28%",
+      "value": 3.29,
+      "display": "3.29%",
       "threshold": "3.5% 이하",
       "hit": true,
       "tone": "bad"
@@ -24,8 +24,8 @@
     {
       "id": "price_high",
       "label": "주가",
-      "value": 91400,
-      "display": "91,400원",
+      "value": 91100,
+      "display": "91,100원",
       "threshold": "85,000원+ 돌파",
       "hit": true,
       "tone": "bad"
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 91.88,
-      "display": "91.88$",
+      "value": 91.93,
+      "display": "91.93$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -72,13 +72,13 @@
       "severity": "bad",
       "type": "dividend_yield",
       "title": "배당수익률 3.5% 이하",
-      "message": "현재 3.28% — 매도 트리거 도달"
+      "message": "현재 3.29% — 매도 트리거 도달"
     },
     {
       "severity": "bad",
       "type": "price_high",
       "title": "주가 85,000원+ 돌파",
-      "message": "현재 91,400원 — 매도 트리거 도달"
+      "message": "현재 91,100원 — 매도 트리거 도달"
     },
     {
       "severity": "warn",
@@ -177,7 +177,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 87.84 USD (2026-12-09, 7일 평균 91.88)",
+      "label": "Brent 원유 종가 88.19 USD (2026-12-09, 7일 평균 91.93)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
