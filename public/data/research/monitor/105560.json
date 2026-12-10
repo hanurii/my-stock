@@ -1,13 +1,13 @@
 {
   "code": "105560",
   "name": "KB금융",
-  "last_checked": "2026-12-10T08:58:27.247+09:00",
+  "last_checked": "2026-12-10T20:08:43.253+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 0.97,
-      "display": "0.97배",
+      "value": 0.96,
+      "display": "0.96배",
       "threshold": "1.1배 돌파",
       "hit": false,
       "tone": "good"
@@ -51,8 +51,8 @@
     {
       "id": "buyback_cancellation_gap",
       "label": "자사주 소각결정 후 경과일",
-      "value": 139,
-      "display": "139일",
+      "value": 140,
+      "display": "140일",
       "threshold": "365일 후속 부재",
       "hit": false,
       "tone": "good"
@@ -108,9 +108,9 @@
       "message": "현재 -47.4% — 매도 트리거 도달"
     },
     {
-      "severity": "info",
+      "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 1건 (관찰 신호 0건 — 키워드 단순 매칭만)",
+      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -122,6 +122,16 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45eFdKdXozcmdCQXRCazlCS1lzUjJLQjc2WmFDY3B3VHRFeFpZQlp4WnVvT2ludFlLT0tmRWh4RnBnWTh3MFBoc3E3eGNWYkx3ZWRNVGlkb0p6WGVORzlLeVZpTDlxekI0bHNr?oc=5",
       "severity": "info",
       "signals": []
+    },
+    {
+      "keyword": "금융당국 자본규제 강화",
+      "date": "2026-12-10",
+      "title": "금융당국, 고위험 주담대 위험가중치 최대 4배로…은행권 자본규제 강화 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wU0dONHJGUnJKalJBZDlQVS1UOV9oT3Mwb1d1LWI5dk9pN1U1aTVvLUlzMm1OazMwSm5BNW9KTjE2ZmJsZXV5aV8tN21PRGRxWWE4b0dja09GZEk?oc=5",
+      "severity": "warn",
+      "signals": [
+        "규제"
+      ]
     }
   ],
   "sources": [
@@ -135,7 +145,7 @@
     },
     {
       "label": "4대 지주 평균 PBR 비교 (3종목)",
-      "ref": "peers: 086790, 316140, 055550 / avg 0.723"
+      "ref": "peers: 086790, 316140, 055550 / avg 0.713"
     },
     {
       "label": "분기 배당 결정 (반기보고서 (2026.06))",
