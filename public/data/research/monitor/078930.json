@@ -1,7 +1,7 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-12T04:01:41.548+09:00",
+  "last_checked": "2026-12-12T07:33:50.914+09:00",
   "metrics": [
     {
       "id": "per",
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 89.79,
-      "display": "89.79$",
+      "value": 89.69,
+      "display": "89.69$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -89,7 +89,7 @@
     {
       "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 10건 (부정 시그널 3건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 15건 (부정 시그널 6건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -102,6 +102,26 @@
       "severity": "bad",
       "signals": [
         "급락"
+      ]
+    },
+    {
+      "keyword": "정제마진 하락",
+      "date": "2026-12-11",
+      "title": "북서유럽 휘발유 정제마진 상승…유가 5% 넘게 하락 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KOG1xWjI5eDE0S0V0elUxb2ltVmdRRlhWYUpFX3FfREVYdndPMGt6eElFM3lYakhaNG1UUnRPMEtHN1E5WUstVWNOSG13Z1MwQUJVLTNIOFc2Ri1CVlBKS3hFWFM4ZnhtX0ZHaFRINHF6dDNxTkE?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
+    },
+    {
+      "keyword": "정제마진 하락",
+      "date": "2026-12-07",
+      "title": "북서유럽 휘발유 정제마진, 원유 가격 하락에 배럴당 $8 돌파 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KYUVBaVRtVFF4R0s2SWZoaFRUSTJRcURYWjhydURGaloxckZTRkNKZENDQjJGekt6WUtXdDBDYktPRnFsaVQxWVRDbVNvVlEzRmVuZEtHXzJRMXZSSmZuaGROaXBieHhHSlBHb3RsYXZvMEROY3c?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
       ]
     },
     {
@@ -147,6 +167,26 @@
     {
       "keyword": "중동 긴장 완화",
       "date": "2026-12-11",
+      "title": "중동 긴장 완화 기대에 국제유가 급락…4개월 만에 최저 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hd3ZKLXYzTnFFR0VaY1RLRFh1WFhHVWxUYWY3czNheExadDRjOGtHZGlFR0tfd2tQaVhHdm4xWEhoTWRPdUEzS2YySjVDLXF5bFVsRkVSX29GUFd3SVh1WTNNRGo3OVE?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "중동 긴장 완화",
+      "date": "2026-12-11",
+      "title": "국제유가, 중동 군사적 긴장 완화 기대감 등 영향 급락⋯WTI 장중 4개월래 최저치 75달러대 - 포커스온경제",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMHhtRUVwUzZrWGlXTUdlZlAzcmNDUk42akp4T1ExX1ZNYjJGZEFlbUQ1WDBxNjJ0SFFKMnhJdGxuWExRTmNEUXpYNHA5aWl5VXhSTnVqWVk1S014V0Ew?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "중동 긴장 완화",
+      "date": "2026-12-11",
       "title": "국제유가 5% 급락…중동 긴장 완화 기대 속 IEA 공급 전망 하향 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qaWhlUXgxMXZOY1ZyaEsza01tZVpQQkxGQzlMQkdmSE9ySXQ1OW1UcURvWFF5NlFqenY2NDN5elNmcG5JaGVrUWpuSFRRYjhWeWdDX0xZSlRQUEM3?oc=5",
       "severity": "bad",
@@ -166,17 +206,30 @@
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-09",
-      "title": "중동 지역의 대화를 촉진하고 긴장을 완화합니다. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2VXQngzd0REYTdQS3BOREMtaWFtOXJvTVRTMGtCZDI3eVM3Q3hwcUVTc1d1U2RuYmxhU1JaRnJqcFkxNzhySmxrazUyaFdZWFV3U2tRcldhMGRDNFI1Qm5uU1otWGhYODVnLXRYZkd4WDdyNngycWxTcGpQa2o4SQ?oc=5",
-      "severity": "info",
-      "signals": []
+      "date": "2026-12-11",
+      "title": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓ - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHlhMEc4aVhycUtHVEhEWDlEYlZFQUVYUlU2LTY3cmlQTEc1OEZkblZhX2poOXNhR1VVbkMzQnhpNGN2QTFCc3BibHFTS0dlYTE3SUt0d1F4eUxCY0lHQmpaU1Q1dGtwd1hzZk1FZUtxZFVRWWgtX0pNSGRMY2t3OG9UNFUycElLa3RoLTB1S3Y2WW5Lb2dmbGJPQTZDd9IBsgFBVV95cUxOX3d6MlZjQW5FVEZNbGJJWEpnMWFVNWtSTVdIN0txV05BbEhnZWd1eGd5VGxYSGlVMm93SzN2LVJGbkFYM2JCeE5hMHFQSXRHWFgtWF9wU0Z5a3FBUGxvZzVqMEZ4c2lpYllKclFteHJoVlJxTXp6WjlFRElqNlZZR0xXRDVRQldWR2VqbS1za2NoYTRVSkxvZnlsX1FoeFZ3T1JiaElHOTlPNHdkbU5iUVJB?oc=5",
+      "severity": "warn",
+      "signals": [
+        "둔화",
+        "우려"
+      ]
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-06",
-      "title": "뉴욕증시, 중동 긴장 완화·기술주 강 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnV2NCOXZ0NmVrZ2dpdmNtRmthNndvX0NINXREYTlneVZ1bjY5T2ZIVVgwbW93WkJmOE1LbXhYOGd3UU9CZjEzY3YzUHdLVlpQdnRlMUhsWFNBYV9wWVRaNU9qeXBWZTI0?oc=5",
+      "date": "2026-12-11",
+      "title": "이스라엘 정권 교체에 국제유가 6% 급락…중동 긴장 완화 기대 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95Zmpfak1iVzlRUWlqTGxPZ3FlZFFaaHJIVjhxSWU4QjlYRkcxSUYzZ3Z1ZXhSQTVFbV9VVmQxd3FjS2h6ckdpM1Atbw?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "중동 긴장 완화",
+      "date": "2026-12-09",
+      "title": "중동 지역의 대화를 촉진하고 긴장을 완화합니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2VXQngzd0REYTdQS3BOREMtaWFtOXJvTVRTMGtCZDI3eVM3Q3hwcUVTc1d1U2RuYmxhU1JaRnJqcFkxNzhySmxrazUyaFdZWFV3U2tRcldhMGRDNFI1Qm5uU1otWGhYODVnLXRYZkd4WDdyNngycWxTcGpQa2o4SQ?oc=5",
       "severity": "info",
       "signals": []
     }
@@ -187,7 +240,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 83.46 USD (2026-12-11, 7일 평균 89.79)",
+      "label": "Brent 원유 종가 82.74 USD (2026-12-11, 7일 평균 89.69)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
