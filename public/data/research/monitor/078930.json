@@ -1,7 +1,7 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-15T15:16:26.594+09:00",
+  "last_checked": "2026-12-16T01:29:00.376+09:00",
   "metrics": [
     {
       "id": "per",
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 87.87,
-      "display": "87.87$",
+      "value": 87.39,
+      "display": "87.39$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -89,7 +89,7 @@
     {
       "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 12건 (부정 시그널 4건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 13건 (부정 시그널 6건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -107,8 +107,8 @@
     {
       "keyword": "두바이유 하락",
       "date": "2026-12-15",
-      "title": "두바이유 17.9% 급락…수입물가 두 달째 하락 - 스페셜경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ193eUN2ZFdYejgzM0VScHJxNUpleGJGQVg3UDFjQWFzRkFVSjA3SHlLcXBZVEtrQlBIcTJkYkEyUHlyX1VoOGh0NmlQRGJtUEozQms2cG5tV2ZCU2lKdWRUbUhLSUQ1TDYyQg?oc=5",
+      "title": "국제유가 급락에 11월 수입물가 4.1% 하락…두바이유 한달새 17.9% 내려 - 서울이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZVI3Z0ZwRW9keWxJYW1TeGdDam5UaS04ekZycnRqbEh5dTNaNjJMVkdZRDFtV0tRYzdiSFlqTUJnLTcxSkk5cndSWWZ2NXIwTXlnUkZnUGl5aFBrOEVzemtFRHF6aHlHWlpvUl93?oc=5",
       "severity": "bad",
       "signals": [
         "급락"
@@ -116,12 +116,12 @@
     },
     {
       "keyword": "두바이유 하락",
-      "date": "2026-12-14",
-      "title": "환율 올랐는데 11월 수입물가 4.1% 하락…두바이유가 끌어내렸다 - 뉴스인스페이스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrb2ZTR1MwWGc5bVV1SWNUd1dqRENFZERBbnJsekVWVmZ3dC1hUUtla04xQjZtMFFMdGE5OXM0cEc5dmpjdWoxd1Nzcno4WWtkOTAza0U0T0pPbmdYSGxhQnlUbFVyWGlFMUVz?oc=5",
-      "severity": "warn",
+      "date": "2026-12-15",
+      "title": "두바이유 17.9% 급락…수입물가 두 달째 하락 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ193eUN2ZFdYejgzM0VScHJxNUpleGJGQVg3UDFjQWFzRkFVSjA3SHlLcXBZVEtrQlBIcTJkYkEyUHlyX1VoOGh0NmlQRGJtUEozQms2cG5tV2ZCU2lKdWRUbUhLSUQ1TDYyQg?oc=5",
+      "severity": "bad",
       "signals": [
-        "하락"
+        "급락"
       ]
     },
     {
@@ -143,14 +143,6 @@
       "signals": [
         "하락"
       ]
-    },
-    {
-      "keyword": "GS칼텍스 적자",
-      "date": "2026-12-08",
-      "title": "GS칼텍스 허세홍 2조7천억 들인 석화 사업 적자 지속 : 사업재편·노사관계 조율에 경영 리더십 시험대 - 허프포스트코리아",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FNkdJX0R4SWRPRWVyR0MtVkp0bklJMVVrVFFiX0xzTHFxcHdtSVJHVndGWEpDR2FvSHNvUU91MU1ZLUdkdVpHTEpydGJmaWdLRDFkdUtONA?oc=5",
-      "severity": "info",
-      "signals": []
     },
     {
       "keyword": "중동 긴장 완화",
@@ -188,6 +180,16 @@
     },
     {
       "keyword": "중동 긴장 완화",
+      "date": "2026-12-11",
+      "title": "국제유가 5% 급락…중동 긴장 완화 기대 속 IEA 공급 전망 하향 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qaWhlUXgxMXZOY1ZyaEsza01tZVpQQkxGQzlMQkdmSE9ySXQ1OW1UcURvWFF5NlFqenY2NDN5elNmcG5JaGVrUWpuSFRRYjhWeWdDX0xZSlRQUEM3?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "중동 긴장 완화",
       "date": "2026-12-14",
       "title": "중동 긴장 완화 기대에 코스피 5130선 회복…외국인 '팔자' 여전 - 뉴스웍스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UNnlXaWdfSURNTEJrMTJON01HUi1EbnJyM1ZpSjlaVTdMckdPT3RDWHhjamg3WjNLM01qaGNvVS1PbVpHTFNQTGpkdDVfRml2MEthT0gyanRIZHA4b3pCZVZGNGpsN29lWFlyV1FkWdIBc0FVX3lxTE91WWZZS2pMRnFqQi1qM2tWOU96R2JLMXF6WDFOb3kxeFJLSkFPMENLNmZFbFFvOGR2TFFCVFg3WktBa0ZNb2ItdDlpbGFwZEczMmNwUUFZRlhTVGI5TlhLVU9KVndySExlUThMd2FnelhNbEE?oc=5",
@@ -196,9 +198,17 @@
     },
     {
       "keyword": "중동 긴장 완화",
+      "date": "2026-12-14",
+      "title": "중동발 긴장 완화 기대에 국제유가 4개월 만에 최저…대한항공 8%·제주항공 15%↑ - 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DT3k0N3l4OWczTEdpZllXSlA5bnV0S2tja2xBY2NaclVjeUgyY0x6akVqelZRbUpaaDNjSHVhU19NY2ZMV1paRW9HUjl2Qk1sZkVWb21DeHNwTGw4QWF4ckJkRC14ZlRSZDJOdg?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "중동 긴장 완화",
       "date": "2026-12-11",
-      "title": "국제유가 5% 급락…중동 긴장 완화 기대 속 IEA 공급 전망 하향 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qaWhlUXgxMXZOY1ZyaEsza01tZVpQQkxGQzlMQkdmSE9ySXQ1OW1UcURvWFF5NlFqenY2NDN5elNmcG5JaGVrUWpuSFRRYjhWeWdDX0xZSlRQUEM3?oc=5",
+      "title": "중동 긴장 완화에 유가 급락…미국 항공주 상승 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vOEVmbmc5XzBzbkVYQTczTUhWYUxTVXhMM29jXy0xSElON3pQeHBMSVdmY3puODJGcll2NEt6NEVveEQ4LUlCMEw3MEZzM29PSGlQS3B1MTFORnRSbkZuZHdUN01CZHpIcTdyTTFKek0?oc=5",
       "severity": "bad",
       "signals": [
         "급락"
@@ -211,7 +221,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 85.05 USD (2026-12-15, 7일 평균 87.87)",
+      "label": "Brent 원유 종가 81.65 USD (2026-12-15, 7일 평균 87.39)",
       "ref": "Yahoo Finance BZ=F"
     },
     {

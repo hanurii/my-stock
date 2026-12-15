@@ -1,13 +1,13 @@
 {
   "code": "086790",
   "name": "하나금융지주",
-  "last_checked": "2026-12-15T15:15:40.070+09:00",
+  "last_checked": "2026-12-16T01:26:51.794+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 0.62,
-      "display": "0.62배",
+      "value": 0.65,
+      "display": "0.65배",
       "threshold": "1.0 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "pbr_premium_pp",
       "label": "4대 지주 평균 대비 PBR 프리미엄",
-      "value": -0.047,
-      "display": "-0.047pp",
+      "value": -0.033,
+      "display": "-0.033pp",
       "threshold": "+0.10pp 이상",
       "hit": false,
       "tone": "good"
@@ -33,11 +33,11 @@
     {
       "id": "foreign_net_buy_4w",
       "label": "최근 20거래일 외국인 순매수",
-      "value": -209144,
-      "display": "-21만주",
+      "value": 36370,
+      "display": "4만주",
       "threshold": "순매도 전환",
-      "hit": true,
-      "tone": "bad"
+      "hit": false,
+      "tone": "good"
     },
     {
       "id": "dividend_qoq_change",
@@ -87,30 +87,13 @@
   ],
   "alerts": [
     {
-      "severity": "bad",
-      "type": "foreign_net_buy_4w",
-      "title": "최근 20거래일 외국인 순매수 순매도 전환",
-      "message": "현재 -21만주 — 매도 트리거 도달"
-    },
-    {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 2건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 1건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
-    {
-      "keyword": "하나은행 제재",
-      "date": "2026-12-08",
-      "title": "하나은행 런던지점, 송금 검증·지연 보고 위반에 제재 - 스페셜경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CVnBrYnVCeHl2RVJTdEhaUGFTdVRqTC1nQ2RqZFVvZWVIc0xRNE9qOEcxbnhZbE94MmdScnhnMWVLandvNmh1cmRqeUQyb0RtcE9EWjBhNVpEYUdtOVpsS1h5WWpWbURuR3JaTA?oc=5",
-      "severity": "warn",
-      "signals": [
-        "지연",
-        "제재"
-      ]
-    },
     {
       "keyword": "금융당국 자본규제 강화",
       "date": "2026-12-10",
@@ -129,7 +112,7 @@
     },
     {
       "label": "4대 지주 평균 PBR 비교 (3종목)",
-      "ref": "peers: 316140, 105560, 055550 / avg 0.667"
+      "ref": "peers: 316140, 105560, 055550 / avg 0.683"
     },
     {
       "label": "분기 배당 결정 ([기재정정]사업보고서 (2025.12))",
@@ -137,7 +120,7 @@
     },
     {
       "label": "외국인 순매수 누적 (20일)",
-      "ref": "네이버 dealTrendInfos / history 2026-12-14"
+      "ref": "네이버 dealTrendInfos / history 2026-12-15"
     },
     {
       "label": "최근 분기 순이익 (2025-FY)",
