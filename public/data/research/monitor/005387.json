@@ -1,7 +1,7 @@
 {
   "code": "005387",
   "name": "현대차2우B",
-  "last_checked": "2026-12-16T01:28:49.862+09:00",
+  "last_checked": "2026-12-16T07:40:52.660+09:00",
   "metrics": [
     {
       "id": "price",
@@ -24,11 +24,11 @@
     {
       "id": "pref_discount",
       "label": "보통주 대비 디스카운트",
-      "value": 44.98,
-      "display": "45.0%",
+      "value": null,
+      "display": "—",
       "threshold": "30% 이하로 축소",
       "hit": false,
-      "tone": "good"
+      "tone": "neutral"
     },
     {
       "id": "buyback_gap",
@@ -52,6 +52,12 @@
   "alerts": [
     {
       "severity": "warn",
+      "type": "pref_discount_missing",
+      "title": "보통주 대비 디스카운트 데이터 미수집",
+      "message": "DART/시세 조회 실패 — 다음 실행에서 재시도"
+    },
+    {
+      "severity": "warn",
       "type": "op_margin",
       "title": "분기 영업이익률 (2026) 임계 근접",
       "message": "현재 5.8% (임계 4% 미만)"
@@ -68,7 +74,7 @@
       "keyword": "현대모비스 분할",
       "date": "2026-12-14",
       "title": "iM증권 \"현대모비스 램프 사업 물적분할, 일정대로 진행 가능성 높아\" - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHRkMtX3Y4Q2V0Sl81a1pIRlNxcXN4N1hReWo3U1VxNzhtRUd6ekliUU5XVFRzT1E4aXlsX1FzVUZRbjkwUDdXXw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE52RkZoWlpRSEZNalZtbDR6dHp4dE90b0x3NnpRYW85NnBQUUdLVG9uMmg1Nl95d2I3R2tCdEFjMFM2UQ?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -93,10 +99,6 @@
     {
       "label": "최근 자사주 소각 공시 (2026-08-26)",
       "ref": "DART 20260826800261"
-    },
-    {
-      "label": "보통주-우선주 디스카운트 (2026-12-15)",
-      "ref": "네이버 lastClose 005380/005387: 271,000원/149,100원"
     },
     {
       "label": "뉴스 RSS",
