@@ -1,7 +1,7 @@
 {
   "code": "105560",
   "name": "KB금융",
-  "last_checked": "2026-12-16T07:40:02.474+09:00",
+  "last_checked": "2026-12-16T10:42:17.009+09:00",
   "metrics": [
     {
       "id": "pbr",
@@ -51,8 +51,8 @@
     {
       "id": "buyback_cancellation_gap",
       "label": "자사주 소각결정 후 경과일",
-      "value": 145,
-      "display": "145일",
+      "value": 146,
+      "display": "146일",
       "threshold": "365일 후속 부재",
       "hit": false,
       "tone": "good"
@@ -116,11 +116,21 @@
     {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 1건 (관찰 신호 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 2건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
+    {
+      "keyword": "금융당국 자본규제 강화",
+      "date": "2026-12-16",
+      "title": "반도체 호황에 가려진 가계부채…금융당국, 은행 자본규제 강화 검토 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mVzFzRDM0b3FfSWNQUHJ5N0NSeGpxeWFhMDR5dWpPZzJSeGhCaU43SFZ4eGJPenJKMHB1Um9rcE04NDVJbzJCUWpxTXVKSmpzTTBUOXFHU1A0WWFXWkRjRmxwU1FBLUJPUGc?oc=5",
+      "severity": "warn",
+      "signals": [
+        "규제"
+      ]
+    },
     {
       "keyword": "금융당국 자본규제 강화",
       "date": "2026-12-10",
