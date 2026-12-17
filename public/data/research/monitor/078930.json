@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-17T04:23:52.102+09:00",
+  "last_checked": "2026-12-17T12:06:28.077+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 2.65,
-      "display": "2.65배",
+      "value": 2.61,
+      "display": "2.61배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "dividend_yield",
       "label": "배당수익률",
-      "value": 3.93,
-      "display": "3.93%",
+      "value": 4.1,
+      "display": "4.10%",
       "threshold": "3.5% 이하",
       "hit": false,
       "tone": "good"
@@ -24,8 +24,8 @@
     {
       "id": "price_high",
       "label": "주가",
-      "value": 76400,
-      "display": "76,400원",
+      "value": 73200,
+      "display": "73,200원",
       "threshold": "85,000원+ 돌파",
       "hit": false,
       "tone": "good"
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 86.88,
-      "display": "86.88$",
+      "value": 86.38,
+      "display": "86.38$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -77,7 +77,7 @@
     {
       "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 12건 (부정 시그널 3건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 14건 (부정 시그널 4건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -90,6 +90,36 @@
       "severity": "bad",
       "signals": [
         "급락"
+      ]
+    },
+    {
+      "keyword": "두바이유 하락",
+      "date": "2026-12-15",
+      "title": "국제유가 급락에 11월 수입물가 4.1% 하락…두바이유 한달새 17.9% 내려 - 서울이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZVI3Z0ZwRW9keWxJYW1TeGdDam5UaS04ekZycnRqbEh5dTNaNjJMVkdZRDFtV0tRYzdiSFlqTUJnLTcxSkk5cndSWWZ2NXIwTXlnUkZnUGl5aFBrOEVzemtFRHF6aHlHWlpvUl93?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "두바이유 하락",
+      "date": "2026-12-15",
+      "title": "두바이유 17.9% 급락…수입물가 두 달째 하락 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ193eUN2ZFdYejgzM0VScHJxNUpleGJGQVg3UDFjQWFzRkFVSjA3SHlLcXBZVEtrQlBIcTJkYkEyUHlyX1VoOGh0NmlQRGJtUEozQms2cG5tV2ZCU2lKdWRUbUhLSUQ1TDYyQg?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
+    },
+    {
+      "keyword": "두바이유 하락",
+      "date": "2026-12-14",
+      "title": "환율 올랐는데 11월 수입물가 4.1% 하락…두바이유가 끌어내렸다 - 뉴스인스페이스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrb2ZTR1MwWGc5bVV1SWNUd1dqRENFZERBbnJsekVWVmZ3dC1hUUtla04xQjZtMFFMdGE5OXM0cEc5dmpjdWoxd1Nzcno4WWtkOTAza0U0T0pPbmdYSGxhQnlUbFVyWGlFMUVz?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
       ]
     },
     {
@@ -132,17 +162,17 @@
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-15",
-      "title": "중동 긴장 완화ㆍ수에즈 운하 복귀…HMM 해상운임 정상화 시험대 - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HUklkZ1NVQno2Ty1zOXBkRkktVWVsR1phOV9TUmdDYXZHQnZmZHQ3dlRYTDUta3ExM19NMUNVQ1huaHQxZ29JTFEwMXNSV0lMbmJZdmFFVTRaSWc0WVFmUHZCOFJGY1U1RVNld1laeUhaSVU?oc=5",
+      "date": "2026-12-13",
+      "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VQUhpSUZrdklhcWR0TklDUnVrSEtZS2w5M0t0NzJxVGpObmFpeWI1NkJ5MFhyRUtzdkYwNEs2X3N2dW9kN3E3Sk8wMmxBUGl4UXpPdDc4cWlLNWZ6Q1hXN3ZleE14T29DNkpvZEs4WVBuSmVGckHSAWZBVV95cUxPUHVHc29URnpaNGNkN1h6ZXNBZktEcXlVQ29RS0pTVkFUQlNfYjk2UmlBUndXS0ppOEZRODNPN1hVdkpSQU82TnMxaENVUlJ0UFZNSmhFcUYzdVBYNkc4ZFp1NndfbHc?oc=5",
       "severity": "info",
       "signals": []
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-13",
-      "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감 - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VQUhpSUZrdklhcWR0TklDUnVrSEtZS2w5M0t0NzJxVGpObmFpeWI1NkJ5MFhyRUtzdkYwNEs2X3N2dW9kN3E3Sk8wMmxBUGl4UXpPdDc4cWlLNWZ6Q1hXN3ZleE14T29DNkpvZEs4WVBuSmVGckHSAWZBVV95cUxPUHVHc29URnpaNGNkN1h6ZXNBZktEcXlVQ29RS0pTVkFUQlNfYjk2UmlBUndXS0ppOEZRODNPN1hVdkpSQU82TnMxaENVUlJ0UFZNSmhFcUYzdVBYNkc4ZFp1NndfbHc?oc=5",
+      "date": "2026-12-15",
+      "title": "중동 긴장 완화ㆍ수에즈 운하 복귀…HMM 해상운임 정상화 시험대 - 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HUklkZ1NVQno2Ty1zOXBkRkktVWVsR1phOV9TUmdDYXZHQnZmZHQ3dlRYTDUta3ExM19NMUNVQ1huaHQxZ29JTFEwMXNSV0lMbmJZdmFFVTRaSWc0WVFmUHZCOFJGY1U1RVNld1laeUhaSVU?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -174,16 +204,6 @@
     },
     {
       "keyword": "중동 긴장 완화",
-      "date": "2026-12-11",
-      "title": "중동 긴장 완화에 유가 급락…미국 항공주 상승 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vOEVmbmc5XzBzbkVYQTczTUhWYUxTVXhMM29jXy0xSElON3pQeHBMSVdmY3puODJGcll2NEt6NEVveEQ4LUlCMEw3MEZzM29PSGlQS3B1MTFORnRSbkZuZHdUN01CZHpIcTdyTTFKek0?oc=5",
-      "severity": "bad",
-      "signals": [
-        "급락"
-      ]
-    },
-    {
-      "keyword": "중동 긴장 완화",
       "date": "2026-12-14",
       "title": "중동발 긴장 완화 기대에 국제유가 4개월 만에 최저…대한항공 8%·제주항공 15%↑ - 서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DT3k0N3l4OWczTEdpZllXSlA5bnV0S2tja2xBY2NaclVjeUgyY0x6akVqelZRbUpaaDNjSHVhU19NY2ZMV1paRW9HUjl2Qk1sZkVWb21DeHNwTGw4QWF4ckJkRC14ZlRSZDJOdg?oc=5",
@@ -197,7 +217,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 84.84 USD (2026-12-16, 7일 평균 86.88)",
+      "label": "Brent 원유 종가 85.9 USD (2026-12-17, 7일 평균 86.38)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
