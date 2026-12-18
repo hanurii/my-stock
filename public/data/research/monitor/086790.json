@@ -1,7 +1,7 @@
 {
   "code": "086790",
   "name": "하나금융지주",
-  "last_checked": "2026-12-18T18:09:37.814+09:00",
+  "last_checked": "2026-12-18T20:41:36.181+09:00",
   "metrics": [
     {
       "id": "pbr",
@@ -33,11 +33,11 @@
     {
       "id": "foreign_net_buy_4w",
       "label": "최근 20거래일 외국인 순매수",
-      "value": -22747,
-      "display": "-2만주",
+      "value": 70148,
+      "display": "7만주",
       "threshold": "순매도 전환",
-      "hit": true,
-      "tone": "bad"
+      "hit": false,
+      "tone": "good"
     },
     {
       "id": "dividend_qoq_change",
@@ -87,12 +87,6 @@
   ],
   "alerts": [
     {
-      "severity": "bad",
-      "type": "foreign_net_buy_4w",
-      "title": "최근 20거래일 외국인 순매수 순매도 전환",
-      "message": "현재 -2만주 — 매도 트리거 도달"
-    },
-    {
       "severity": "warn",
       "type": "news_keyword_hit",
       "title": "리스크 키워드 매칭 뉴스 1건 (관찰 신호 1건 포함)",
@@ -126,7 +120,7 @@
     },
     {
       "label": "외국인 순매수 누적 (20일)",
-      "ref": "네이버 dealTrendInfos / history 2026-12-17"
+      "ref": "네이버 dealTrendInfos / history 2026-12-18"
     },
     {
       "label": "최근 분기 순이익 (2025-FY)",
