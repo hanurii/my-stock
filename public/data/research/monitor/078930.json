@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-21T10:54:48.176+09:00",
+  "last_checked": "2026-12-21T19:07:37.844+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 2.49,
-      "display": "2.49배",
+      "value": 2.55,
+      "display": "2.55배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 86.69,
-      "display": "86.69$",
+      "value": 86.57,
+      "display": "86.57$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -77,7 +77,7 @@
     {
       "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 6건 (부정 시그널 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 4건 (부정 시그널 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -119,22 +119,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HUklkZ1NVQno2Ty1zOXBkRkktVWVsR1phOV9TUmdDYXZHQnZmZHQ3dlRYTDUta3ExM19NMUNVQ1huaHQxZ29JTFEwMXNSV0lMbmJZdmFFVTRaSWc0WVFmUHZCOFJGY1U1RVNld1laeUhaSVU?oc=5",
       "severity": "info",
       "signals": []
-    },
-    {
-      "keyword": "중동 긴장 완화",
-      "date": "2026-12-14",
-      "title": "코스피, 중동 긴장 완화에 1.32% 반등…5100선 회복 - 인더스트리뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdzlnTW5JOHpCRloyZVl4enFXdzFzTm1sMWRvQTlEVDc4NldMZWZCa2I4M19tNW55czFydDcwSW43Mm9WMXlvck9rNXlDZzZmQjBmT3ZEOWd0eXJnR2JqUHFzNWstSXNuRmRnRm9laHd6QQ?oc=5",
-      "severity": "info",
-      "signals": []
-    },
-    {
-      "keyword": "중동 긴장 완화",
-      "date": "2026-12-14",
-      "title": "중동 긴장 완화 기대에 코스피 5130선 회복…외국인 '팔자' 여전 - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UNnlXaWdfSURNTEJrMTJON01HUi1EbnJyM1ZpSjlaVTdMckdPT3RDWHhjamg3WjNLM01qaGNvVS1PbVpHTFNQTGpkdDVfRml2MEthT0gyanRIZHA4b3pCZVZGNGpsN29lWFlyV1FkWdIBc0FVX3lxTE91WWZZS2pMRnFqQi1qM2tWOU96R2JLMXF6WDFOb3kxeFJLSkFPMENLNmZFbFFvOGR2TFFCVFg3WktBa0ZNb2ItdDlpbGFwZEczMmNwUUFZRlhTVGI5TlhLVU9KVndySExlUThMd2FnelhNbEE?oc=5",
-      "severity": "info",
-      "signals": []
     }
   ],
   "sources": [
@@ -143,7 +127,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 88.23 USD (2026-12-21, 7일 평균 86.69)",
+      "label": "Brent 원유 종가 87.4 USD (2026-12-21, 7일 평균 86.57)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
