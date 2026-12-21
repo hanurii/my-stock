@@ -1,7 +1,7 @@
 {
   "code": "175330",
   "name": "JB금융지주",
-  "last_checked": "2026-12-19T00:41:18.405+09:00",
+  "last_checked": "2026-12-21T10:54:26.210+09:00",
   "metrics": [
     {
       "id": "pbr",
@@ -24,8 +24,8 @@
     {
       "id": "foreign_ratio",
       "label": "외국인 지분율",
-      "value": 34.29,
-      "display": "34.29%",
+      "value": 34.26,
+      "display": "34.26%",
       "threshold": "25% 이하",
       "hit": false,
       "tone": "good"
@@ -51,8 +51,8 @@
     {
       "id": "buyback_program_status",
       "label": "자사주 프로그램 (마지막 소각결정 · 후속 지연)",
-      "value": 148,
-      "display": "148일",
+      "value": 151,
+      "display": "151일",
       "threshold": "180일+ (1,550억 트랜치 미집행)",
       "hit": false,
       "tone": "warn"
@@ -114,16 +114,48 @@
       "severity": "warn",
       "type": "buyback_program_status",
       "title": "자사주 프로그램 (마지막 소각결정 · 후속 지연) 임계 근접",
-      "message": "현재 148일 (임계 180일+ (1,550억 트랜치 미집행))"
+      "message": "현재 151일 (임계 180일+ (1,550억 트랜치 미집행))"
     },
     {
-      "severity": "bad",
+      "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 2건 (부정 시그널 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 5건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-12-19",
+      "title": "은행권 부실채권 부담 확대…지방은행 건전성 ‘빨간불’ - 보험매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iSVJROTdua1RPUVo2MUJzQURJQ21zZy1wdzNmckJtVklpRzRfN2pCZVRGbGxXX3VvWC0wR05FcVY5Yk40Q0FFUzV3QTZiQWlXOWxScXNzVHpLb2s1N3Vsai1qNHI2NDR0?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-12-19",
+      "title": "中企 연체율 4년 새 3.5배…지방은행 충당금, 부실채권에도 못 미쳐 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXRvWkxBZFBYZlBVVmVBcWswVW9HU3lsTlQ5MUNfQlE3OWNKMW1IRnM3Ty1PRFBaWFktWTUtc29WRHRSTDhpblJ1eWlIYlk4bE5CWklXZ0F1WjBFZXJ3aWRwM1R6cWhhSXpsU2EyWl96ekY1Nko3cDRkTmtKcHUyVg?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-12-21",
+      "title": "은행권 건전성 악화…중기 연체율 4배 육박·지방은행 부실 확대 - www.ppss.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zdW1ydExwN05CX1RWMTM0NU9GWmhLOFVKMzhDcEk1YnpBV0gxT1NGSVg1WkszYWhJa3U0SDZ4c2J5aE90WlF6OG9keHJveS1CbmlERUNFMnY3WEM0eE1SOGNqb2o?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "지방은행 부실",
+      "date": "2026-12-19",
+      "title": "은행권 부실 위험 확대…중기 연체율 급등·지방은행 건전성 악화 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlclBuNmpQU29vSHI4VkpGWkU3NkNwRHVWN1BIdTRBZUVhQnNvUmhLdkVJcnlTUG5jdFB2TmEwQU1PRGYtbTBYdlZuYmQxeFM5SHFDRnJ0c2dmamJwY2ZGR3RGcGpWVXVOS3ZrZHVHMUvSAXRBVV95cUxPOE5pTHN2M2NRNG9uWE5NZ0JjYzA4ZlBFVHlXV3ZwaWRQd0J0OWwzS0JZLWtQcEdlVFBOTHAyODBlYzdvNVd5a25CRkJMb1RRNDAyM1N4ZDVVLUMzQUxhanVKbkVQX0JsOERaSWZPbjNsX3ByYQ?oc=5",
+      "severity": "info",
+      "signals": []
+    },
     {
       "keyword": "지방은행 부실",
       "date": "2026-12-16",
@@ -132,16 +164,6 @@
       "severity": "warn",
       "signals": [
         "규제"
-      ]
-    },
-    {
-      "keyword": "지방은행 부실",
-      "date": "2026-12-18",
-      "title": "지방은행 부실 모기지로 주가 급락, 금융 불안 확산 - 머니터링",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdV9MRUxOYTk5eVlYZld4Njk1OVl1NGdSR2lDYnBpT0RWVHBfamp3N0l1dFhkRldrOWJPcW45Y0g3cTA0T2tJSkhXakVoajAyM0FCeks3RGJuNHItVjc1UUZQOWkxYWhiRER5WXFEZU9QSnl4Y2JITFdJNnpGeFRPMTdyS2RSQ3hray14S3M3NA?oc=5",
-      "severity": "bad",
-      "signals": [
-        "급락"
       ]
     }
   ],
