@@ -1,16 +1,16 @@
 {
   "code": "000660",
   "name": "SK하이닉스",
-  "last_checked": "2026-12-22T03:41:14.758+09:00",
+  "last_checked": "2026-12-22T12:42:15.173+09:00",
   "metrics": [
     {
       "id": "pbr",
       "label": "PBR",
-      "value": 7.52,
-      "display": "7.52배",
+      "value": 7.19,
+      "display": "7.19배",
       "threshold": "8배 돌파",
       "hit": false,
-      "tone": "warn"
+      "tone": "good"
     },
     {
       "id": "op_margin",
@@ -70,12 +70,6 @@
   "alerts": [
     {
       "severity": "warn",
-      "type": "pbr",
-      "title": "PBR 임계 근접",
-      "message": "현재 7.52배 (임계 8배 돌파)"
-    },
-    {
-      "severity": "warn",
       "type": "affiliate_ratio",
       "title": "계열사 거래 매출 비율 (1년) 임계 근접",
       "message": "현재 6.711% (임계 매출의 7% 초과)"
@@ -85,9 +79,32 @@
       "type": "affiliate_yoy_pp",
       "title": "계열사 거래 비율 YoY 변화 +2%p 이상 급증",
       "message": "현재 3.41%p — 매도 트리거 도달"
+    },
+    {
+      "severity": "info",
+      "type": "news_keyword_hit",
+      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 0건 — 키워드 단순 매칭만)",
+      "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
-  "news_hits": [],
+  "news_hits": [
+    {
+      "keyword": "삼성 HBM4 엔비디아 공급",
+      "date": "2026-12-19",
+      "title": "SK하이닉스·삼성전자, HBM4 패권 전쟁 본격화…엔비디아 루빈 칩 공급권 격돌 - 초이스스탁US",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnTENxYVplbnNNUXdvRkUwLUxUNnRRaEJLX0p5dnhNZkFRNWlsZ051c0RlNm5jWGFZZjdOYzkxZjZfT2NVMzUwaWJjRmlGUllWa3NzWFlISEk4RHA5ZThGMDI4R1ExZ0xXYVUtMWdpNm8?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "삼성 HBM4 엔비디아 공급",
+      "date": "2026-12-16",
+      "title": "삼성전자, 엔비디아에 HBM4 공급 '눈앞' - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naUNPNWVuUmpSTkF2R3hiVXBCckMxcTVKVHlIb2hkX0pteFQ5WWwyRFhFdFdMOGlISnlRY0hNTzVrdER6c05yclNmY2FfNHZXUEtxRkdIdDRVdmREbEtYeVpQSHk3ajhv?oc=5",
+      "severity": "info",
+      "signals": []
+    }
+  ],
   "sources": [
     {
       "label": "PER/PEG/PBR 스코어",
@@ -104,6 +121,10 @@
     {
       "label": "SK스퀘어(주) 보유 비율 (2026)",
       "ref": "DART 20260814003509 (hyslrSttus)"
+    },
+    {
+      "label": "뉴스 RSS",
+      "ref": "news.google.com/rss (7일)"
     }
   ]
 }
