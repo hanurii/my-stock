@@ -1,13 +1,13 @@
 {
   "code": "078930",
   "name": "GS",
-  "last_checked": "2026-12-23T01:34:25.968+09:00",
+  "last_checked": "2026-12-23T12:09:10.956+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 2.51,
-      "display": "2.51배",
+      "value": 2.57,
+      "display": "2.57배",
       "threshold": "10배 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "dividend_yield",
       "label": "배당수익률",
-      "value": 4.26,
-      "display": "4.26%",
+      "value": 4.3,
+      "display": "4.30%",
       "threshold": "3.5% 이하",
       "hit": false,
       "tone": "good"
@@ -24,8 +24,8 @@
     {
       "id": "price_high",
       "label": "주가",
-      "value": 70500,
-      "display": "70,500원",
+      "value": 69700,
+      "display": "69,700원",
       "threshold": "85,000원+ 돌파",
       "hit": false,
       "tone": "good"
@@ -60,8 +60,8 @@
     {
       "id": "oil_price_brent",
       "label": "Brent 7일 평균 (두바이유 대용)",
-      "value": 87.94,
-      "display": "87.94$",
+      "value": 89.21,
+      "display": "89.21$",
       "threshold": "70달러 이하 (정유 매크로 약화)",
       "hit": false,
       "tone": "good"
@@ -77,7 +77,7 @@
     {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 1건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -91,14 +91,6 @@
       "signals": [
         "하락"
       ]
-    },
-    {
-      "keyword": "중동 긴장 완화",
-      "date": "2026-12-15",
-      "title": "중동 긴장 완화ㆍ수에즈 운하 복귀…HMM 해상운임 정상화 시험대 - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HUklkZ1NVQno2Ty1zOXBkRkktVWVsR1phOV9TUmdDYXZHQnZmZHQ3dlRYTDUta3ExM19NMUNVQ1huaHQxZ29JTFEwMXNSV0lMbmJZdmFFVTRaSWc0WVFmUHZCOFJGY1U1RVNld1laeUhaSVU?oc=5",
-      "severity": "info",
-      "signals": []
     }
   ],
   "sources": [
@@ -107,7 +99,7 @@
       "ref": "public/data/naver-m-stock.json"
     },
     {
-      "label": "Brent 원유 종가 91.19 USD (2026-12-22, 7일 평균 87.94)",
+      "label": "Brent 원유 종가 90.92 USD (2026-12-23, 7일 평균 89.21)",
       "ref": "Yahoo Finance BZ=F"
     },
     {
