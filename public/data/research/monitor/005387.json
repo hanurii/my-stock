@@ -1,13 +1,13 @@
 {
   "code": "005387",
   "name": "현대차2우B",
-  "last_checked": "2026-12-24T21:55:23.375+09:00",
+  "last_checked": "2026-12-25T01:14:47.848+09:00",
   "metrics": [
     {
       "id": "price",
       "label": "우선주 종가",
-      "value": 169300,
-      "display": "169,300원",
+      "value": 166500,
+      "display": "166,500원",
       "threshold": "320,000원 돌파",
       "hit": false,
       "tone": "good"
@@ -15,8 +15,8 @@
     {
       "id": "per",
       "label": "PER",
-      "value": 4.47,
-      "display": "4.47배",
+      "value": 4.4,
+      "display": "4.40배",
       "threshold": "9배 돌파",
       "hit": false,
       "tone": "good"
@@ -57,21 +57,13 @@
       "message": "현재 5.8% (임계 4% 미만)"
     },
     {
-      "severity": "bad",
+      "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 14건 (부정 시그널 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 12건 (관찰 신호 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
-    {
-      "keyword": "트럼프 자동차 관세",
-      "date": "2026-12-24",
-      "title": "트럼프, 4월 2일 자동차 수입 관세 부과 시사 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBobFhpaXVwd05pbzV4ZGFVSk8tUFJRNzZGMVRLUTNHTGNXd3RhcjR5a1FZWFkzam1keDlFVjB1eElaQ2hVUzl5aVAyeE8?oc=5",
-      "severity": "info",
-      "signals": []
-    },
     {
       "keyword": "트럼프 자동차 관세",
       "date": "2026-12-23",
@@ -82,19 +74,21 @@
     },
     {
       "keyword": "트럼프 자동차 관세",
-      "date": "2026-12-24",
-      "title": "트럼프 관세 폭풍, 재규어랜드로버 미국 수출 '일시 중단' - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFpGUnBRb1M2X1cxdWtQUkhNRGJtLTZXT2dVYXJ2Q3RrT2xTdzltaDRUNWpOQWNIbHBqYXROX1hZVlNhQ1RjNDRuQnY3RWxPaXpZY0JnemlkaWl1VzdZa1pNRzV3Q0o2bGh2eWI1Z3h4NjVlcTdyR2RjS0RkLS1GczhTeGxlTFUzVl9jSUJ6QUdZRlg0TnQ4aGtzRVdBOGhDVU9HazVEX3pyaGJUQ25GZjd3WngwbTJYZXYtQkFWUE50SmFYblprWGlkMjI4a3ZPblF0Z3VLSQ?oc=5",
+      "date": "2026-12-23",
+      "title": "트럼프 대통령, 자동차 부품 관세 부담 완화 조치 발표 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14Y3BkempUWnFFZEN0OXduc2tJRkozT2gyZnZ4V2FLNWNDT3B0Mm5Zc0VJMlN2MWRhT0VBSDV2RVZ5N2tRalRkeTU5aGE?oc=5",
       "severity": "info",
       "signals": []
     },
     {
-      "keyword": "트럼프 자동차 관세",
+      "keyword": "현대차 미국 관세",
       "date": "2026-12-24",
-      "title": "트럼프 관세 폭탄, 토요타 300만 대 생산 시스템 '흔들' - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZY0lxNmtCZUluYnJVb1hYcWY3dDkzOUFvekE2WnJzY0EyZUgyN3c1c2gtNUZ1N3ExdU9RcjM1VUhmNVprakgxR3J4SjQ?oc=5",
-      "severity": "info",
-      "signals": []
+      "title": "현대차, EV 수요 감소와 미국 관세 영향으로 울산 공장 일부 생산 중단 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHbDk4U3p2U2lsT3ZtSWFvOWlrSnJ1S1ItMmI1Z2djcEZLVS1neGdod3VpQnBlRFZwd0U5Z2l3Nm5hdkV4a2Y4MzBtZUU?oc=5",
+      "severity": "warn",
+      "signals": [
+        "감소"
+      ]
     },
     {
       "keyword": "현대차 미국 관세",
@@ -121,16 +115,6 @@
       "signals": []
     },
     {
-      "keyword": "현대차 미국 판매 감소",
-      "date": "2026-12-24",
-      "title": "포드·현대차 11월 미국 전기차 판매 감소, EV 수요 급락 뚜렷 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NUG9fNmFIS1BhQkYyOU1OWEx4ckNtNnNLMWs3S2JkbURqbHliUUdGLTJiSU5rSHdhdkJUajVpckxZYXFjbHg1TzF6VXA?oc=5",
-      "severity": "bad",
-      "signals": [
-        "급락"
-      ]
-    },
-    {
       "keyword": "현대모비스 분할",
       "date": "2026-12-20",
       "title": "\"현대모비스, 1.6조 부담에도 램프사업 분할…사업 재편 의지 확인\"-하나 - 한국경제",
@@ -148,14 +132,6 @@
     },
     {
       "keyword": "현대모비스 분할",
-      "date": "2026-12-18",
-      "title": "현대모비스, 1.6조원 매수청구에도 램프사업 물적분할 추진 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rUWUwTENSLTczemwwWnZfME0wTXlFYjFjMTZYcTNlSDN3LVQ0bUlhUEdPQXAxRWlaNUZfZnJ5V21pdFFVckRLMm1aMlRGZw?oc=5",
-      "severity": "info",
-      "signals": []
-    },
-    {
-      "keyword": "현대모비스 분할",
       "date": "2026-12-21",
       "title": "현대모비스, 램프사업 분할 강행 소식에 연이틀 '급등' - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZUJrTk1SYTk2ODJHVUlyaU52eEYtbWQ5V2Vnei1STzZRM0N4V2ZMYlRSSFZxZmpMZWcwbzdVb1lkMDI4Qkh4WldCSmQ2MW0zRlQ4QTQ1YTBMY1pBcWcxVEUyWkc3cVVY?oc=5",
@@ -164,9 +140,17 @@
     },
     {
       "keyword": "현대모비스 분할",
-      "date": "2026-12-24",
-      "title": "현대모비스 46만3000원…램프 사업 물적분할 일정 공시 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83bDJfXzRZVDVlcWl3RVlORVEyTGtSeU1KU2JYdXV1YzN0c1BHSlQ2MWdBRng0QjY2NVlFY3F2REZFX296X2JCS0l1ZHg2ci1lUW0yaDNRdkt5cmZMVDlJaEVuSWVzR2trdFZ1NXFB0gFyQVVfeXFMTjFQOGsyVTV0WTNTMU1NSV9KV3NtR3g1UURROVRCMVoxSFRBYWpiZDZlTGdmWXg5RWxzU3NqOFk1cXBYU3VobVF2ZEhURFNPQjdUWEcwZm5ja1FIMmJoamd5WldsSk5Yb3lEWmgxV1V0ZDJ3?oc=5",
+      "date": "2026-12-18",
+      "title": "현대모비스, 1.6조원 매수청구에도 램프사업 물적분할 추진 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rUWUwTENSLTczemwwWnZfME0wTXlFYjFjMTZYcTNlSDN3LVQ0bUlhUEdPQXAxRWlaNUZfZnJ5V21pdFFVckRLMm1aMlRGZw?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "현대모비스 분할",
+      "date": "2026-12-20",
+      "title": "\"현대모비스, 램프사업 분할·로봇사업 집중…목표가↑\" - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aYVg4U3hFajdNb3ZlODREQ2hSNHVVVDQ4Y1BzdmktWXR5aE5sN2RsWnVuWVhHNXZmWXFWMEtucXVrYl9pTTlTSElUOGRXZjRUQmZXNUJ6VWhMaFJsU1lpNEU3S1U3MTYy0gFuQVVfeXFMTUNkZ1FEdVNpUE1Qekt2V19zbFlUX3djQnlaSGlYc1FUVWZBeVJtZGVxbkt0MTdxZ0NCbFV1Q0UteThBdTFnV1I2OW9qVnpwbGFCRUpHX1J3cG1JUGU0dHdlWnBIa2hrOUFPNnNpVFE?oc=5",
       "severity": "info",
       "signals": []
     },
