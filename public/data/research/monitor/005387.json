@@ -1,7 +1,7 @@
 {
   "code": "005387",
   "name": "현대차2우B",
-  "last_checked": "2026-12-25T01:14:47.848+09:00",
+  "last_checked": "2026-12-25T11:57:47.313+09:00",
   "metrics": [
     {
       "id": "price",
@@ -33,8 +33,8 @@
     {
       "id": "buyback_gap",
       "label": "자사주 소각 공시 공백",
-      "value": 120,
-      "display": "120일",
+      "value": 121,
+      "display": "121일",
       "threshold": "365일 경과",
       "hit": false,
       "tone": "good"
@@ -57,26 +57,66 @@
       "message": "현재 5.8% (임계 4% 미만)"
     },
     {
-      "severity": "warn",
+      "severity": "bad",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 12건 (관찰 신호 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 19건 (부정 시그널 1건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
   "news_hits": [
     {
       "keyword": "트럼프 자동차 관세",
-      "date": "2026-12-23",
-      "title": "트럼프, 한국 자동차 관세 25%로 인상 방침...국회 무역합의 비준 왜 안해 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03OUJJSmVmTGFHSEhVek1SV1pGVFFZcHlYVFVoQnN0eXhNLU1zTlpOU3l2SG5zd0R5NGdHY3I2VWZoaGRjTnBnNTV6WUc?oc=5",
+      "date": "2026-12-24",
+      "title": "트럼프, 4월 2일 자동차 수입 관세 부과 시사 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBobFhpaXVwd05pbzV4ZGFVSk8tUFJRNzZGMVRLUTNHTGNXd3RhcjR5a1FZWFkzam1keDlFVjB1eElaQ2hVUzl5aVAyeE8?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "트럼프 자동차 관세",
+      "date": "2026-12-24",
+      "title": "트럼프 “자동차 관세 인상 가능”…미국 내 공장 유치 압박 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nM2lGd0dmWmdVLU4wdHgyQURvMjNWMWxrVTZVUVN1cXMtREJUd2U4SDlrXzRoZWc1STlobGdzSkRTejdpYXFXNzBia1U?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "트럼프 자동차 관세",
+      "date": "2026-12-24",
+      "title": "트럼프 미 대통령, 유럽산 자동차·트럭 관세 25% 인상 발표 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ta1ZPeTNnaV9rTlNBZk9NUEY5WTJHYWpRWXBNbTJwYkpUUEl4SEVycWFjQldQY0pmMy1NS0w0MHI5VHAtZkg1dFUtNkl2YWxiM2lUWmcwd0E0WE9NWnc?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "트럼프 자동차 관세",
+      "date": "2026-12-24",
+      "title": "트럼프 정부 관세 쇼크, 자동차 업계 '비상 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzR3eHF0aktXNnpmaGVMS2NFRWUyUC15Zzl5THhKeG1TaF9TSDBkdm13LTR3TV83VGNxRlloUm1JZVNzUThHZ2hCNkdaMmxQN3JLV0QwX3dMM2JWYWRRc2s4RDEwUzJzZWVEVjdTVFpNSE94cUFZTlV2TUQ3Q21NajlES2huQWJPQk5LMDJqN3p0MXM0SnFNbWhHOGx1N3FVeFNhczczVjNkNl9CbnNHQVB6WGt1YkpRdGtfSEFibGpnVVhtNlNSVGdfcllCQnBLS3lNRHZrQ29JUQ?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "트럼프 자동차 관세",
+      "date": "2026-12-24",
+      "title": "도널드 트럼프, 독일차가 미국차 되길 바래… 법인세 인하 · 관세 인상 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ScTQ2OXh4Njl0bndrS1Q1d01WdHNFRk9KQWZ5dF9OYWFWLUtGT0I0TERYTm1oWEhycmwzeFhuT0hSbmRuOVhGbTNLNGU0Tm40NXRsZVJoMElBZTBzZGc?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "트럼프 자동차 관세",
+      "date": "2026-12-24",
+      "title": "트럼프, 韓 제품 25% 관세...기본 관세 추가하면 최대 35%... 자동차 비상 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmFjODJxT1JXano1eXNvUzVfbktVNDktS1dYM09XdVh1MUlvM1ZESUQ4Q3k1bnhCWHVjeUVIMkZIeDlCWTgwa3dqV0twV0VJVTBzUHFjM1ZuUDlmelB4ZTBaMW9EdmV6cFpnenA2SHJ3V055OG1LM3FvNlBxeEwyMUh4OFpVYlhKVENHTmhrZklWVWFpcnoySFJRQTJHeXdVQnN0TGRUUl84ckYwT2w5X3JHMzR0ak92Vnp6ZDRxemtuWGxsRW9aaFZSbTU?oc=5",
       "severity": "info",
       "signals": []
     },
     {
       "keyword": "트럼프 자동차 관세",
       "date": "2026-12-23",
-      "title": "트럼프 대통령, 자동차 부품 관세 부담 완화 조치 발표 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14Y3BkempUWnFFZEN0OXduc2tJRkozT2gyZnZ4V2FLNWNDT3B0Mm5Zc0VJMlN2MWRhT0VBSDV2RVZ5N2tRalRkeTU5aGE?oc=5",
+      "title": "트럼프, 한국 자동차 관세 25%로 인상 방침...국회 무역합의 비준 왜 안해 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03OUJJSmVmTGFHSEhVek1SV1pGVFFZcHlYVFVoQnN0eXhNLU1zTlpOU3l2SG5zd0R5NGdHY3I2VWZoaGRjTnBnNTV6WUc?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -93,8 +133,26 @@
     {
       "keyword": "현대차 미국 관세",
       "date": "2026-12-24",
-      "title": "정부·현대차그룹·하나은행, 6,300억 원 펀드 조성…미국 관세 여파 부품사 지원 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NRkE0aVNfQnBZZVVQWDc0WHVYOC05Vy1uSC10djdYcURkcURUTGhlSW5nTkItdW5HSnQwc2liZTY1b2xPdndIQk1rd0k?oc=5",
+      "title": "현대차 앨라배마 공장, 미국 관세 영향으로 수출 대폭 축소 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zVGh3Vl9SNHNabUdNS0NaT3pob0FNR1BIdjlsNnpIRC1DQXFqWGVoNzk3TmdVNDNLSjBaR291NjRyQVZiZWdjdng4aEg?oc=5",
+      "severity": "warn",
+      "signals": [
+        "축소"
+      ]
+    },
+    {
+      "keyword": "현대차 미국 관세",
+      "date": "2026-12-24",
+      "title": "현대차, 美 관세 대응 전담조직 신설… 투싼 일부 생산 미국으로 이전 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52N3lUcWtYbW1yVkVycVBONEJYUEdKa1VfTktPcWRmdEhjcGFZNkhUVm8tby0wVkZxQUxhUjFuN1hKMEVRdS1oZVZEXzY?oc=5",
+      "severity": "info",
+      "signals": []
+    },
+    {
+      "keyword": "현대차 미국 관세",
+      "date": "2026-12-24",
+      "title": "현대차, 미국 조지아 공장 생산 능력 확대 계획...현지화로 관세와 경쟁 극복 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xcWpvOWFjYUdjVmtuSXVtMy0tWk9vY3Y3WGZ1amNWU3FSVW9JS2VnQTRIa3RLRjQyYWxLM1VGbE5pS3VrMnZnVWNKQkY?oc=5",
       "severity": "info",
       "signals": []
     },
@@ -113,6 +171,16 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sVlZ0WHlZdW13VDFDZVRXRmJEOTE0VWFRVTlEbGg3Vnd5a0xFR2RRcGxtdlYxTndSTkUwRVk1aDM2QjU3TDRVU2lzZDhIeUU0RmZMT0R6QQ?oc=5",
       "severity": "info",
       "signals": []
+    },
+    {
+      "keyword": "현대차 미국 판매 감소",
+      "date": "2026-12-24",
+      "title": "포드·현대차 11월 미국 전기차 판매 감소, EV 수요 급락 뚜렷 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NUG9fNmFIS1BhQkYyOU1OWEx4ckNtNnNLMWs3S2JkbURqbHliUUdGLTJiSU5rSHdhdkJUajVpckxZYXFjbHg1TzF6VXA?oc=5",
+      "severity": "bad",
+      "signals": [
+        "급락"
+      ]
     },
     {
       "keyword": "현대모비스 분할",
@@ -140,14 +208,6 @@
     },
     {
       "keyword": "현대모비스 분할",
-      "date": "2026-12-18",
-      "title": "현대모비스, 1.6조원 매수청구에도 램프사업 물적분할 추진 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rUWUwTENSLTczemwwWnZfME0wTXlFYjFjMTZYcTNlSDN3LVQ0bUlhUEdPQXAxRWlaNUZfZnJ5V21pdFFVckRLMm1aMlRGZw?oc=5",
-      "severity": "info",
-      "signals": []
-    },
-    {
-      "keyword": "현대모비스 분할",
       "date": "2026-12-20",
       "title": "\"현대모비스, 램프사업 분할·로봇사업 집중…목표가↑\" - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aYVg4U3hFajdNb3ZlODREQ2hSNHVVVDQ4Y1BzdmktWXR5aE5sN2RsWnVuWVhHNXZmWXFWMEtucXVrYl9pTTlTSElUOGRXZjRUQmZXNUJ6VWhMaFJsU1lpNEU3S1U3MTYy0gFuQVVfeXFMTUNkZ1FEdVNpUE1Qekt2V19zbFlUX3djQnlaSGlYc1FUVWZBeVJtZGVxbkt0MTdxZ0NCbFV1Q0UteThBdTFnV1I2OW9qVnpwbGFCRUpHX1J3cG1JUGU0dHdlWnBIa2hrOUFPNnNpVFE?oc=5",
@@ -158,7 +218,7 @@
       "keyword": "현대차 지배구조 개편",
       "date": "2026-12-21",
       "title": "현대모비스, 1조6000억원 매수청구 불구 램프사업 6000억원 매각 강행…현대차그룹 지배구조 개편 신호탄 되나 - 필드뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tWFo0ZGlQc0pmTGNSRGZpcF9iOUMyLUdMQW5vdWVUWnhIanppUFZwZllrWkROSU5FT3BKeUtFS292REF6UWQ0TTlscGZmV05OQXFseWNYYzZNOS12ZFhFaGtlMXYya1Ax0gFsQVVfeXFMT2dMYnROcm1UN1hDeWZNRDhqMl8tTlZ6ZElROURBd1l6NjcyY0stc0o3TFExaHlRNEQxckFpMDhBajRfUmhsWUFvdFZIX0FKdkw5V01zSTBqQUFBb2UtSGpXbEVyamw3UjE1M2dP?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZ19NY0ZCVVViRDRYb2UxMXcwTUxwUU55WlZXX25TZmpOZHFXQy1xeXpOTzA5Nm1FT2U2TlBOcE5kNE9TeGtEcWlSMWF0UXhUVTV6R2hsWS01X2dpeDJZMTJSWU1tN2hrdVHSAWxBVV95cUxPZ0xidE5ybVQ3WEN5Zk1EOGoyXy1OVnpkSVE5REF3WXo2NzJjSy1zSjdMUTFoeVE0RDFyQWkwOEFqNF9SaGxZQW90VkhfQUp2TDlXTXNJMGpBQUFvZS1IaldsRXJqbDdSMTUzZ08?oc=5",
       "severity": "info",
       "signals": []
     }
