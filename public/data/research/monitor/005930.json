@@ -1,13 +1,13 @@
 {
   "code": "005930",
   "name": "삼성전자",
-  "last_checked": "2026-12-26T01:18:38.140+09:00",
+  "last_checked": "2026-12-28T11:41:57.506+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 27.84,
-      "display": "27.84배",
+      "value": 27.36,
+      "display": "27.36배",
       "threshold": "35배 돌파",
       "hit": false,
       "tone": "good"
@@ -89,7 +89,7 @@
     {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 2건 (관찰 신호 1건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 4건 (관찰 신호 3건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -98,9 +98,19 @@
       "keyword": "삼성전자 파운드리 적자",
       "date": "2026-12-23",
       "title": "삼성전자, HBM4로 SK하이닉스 잡는다 … “파운드리, 만년 적자 ‘탈출’ 하나” - CEO스코어데일리",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuV0E3Nkd5UklYbFBuV3lmQ19vX2tRWnZJT0hpMjkzbzAwWkQ4YlI2bGlndlliYTVieE9MUjBDQ2RvdHAtRmd4R3JUX1ZaUlQ0MkZlOHZhNzJXTXVDOGU2a0FoN3RleGxkVHpJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8td3dTeWlWTU03WXdhalRIVm9kWHR1WjRTRURkV3IyUU5XLTd4bi13c0dRTlY1bFR4Vl9ZQndEQVp2SHpmYnNld0lmQkVUbzY2Tmk1c0VOSXUtdTh5andwSHJlWEJpdS13?oc=5",
       "severity": "info",
       "signals": []
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-27",
+      "title": "SK하이닉스, 다운사이클 선반영에 주주환원 기대감까지…\"메모리 가격 하락해도 낙폭 제한적\" - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EWkxXR1JJakNUbW5Cel9GZjZMbnVGWHVPbEViMG40WWctNTA0WmJUVEd6RFRtU3VTMVdrREs2Z0JrTHZQZVVkbFJuaTdRUUtBbFpWQ2FDbTk1Yk5mSk45MVNlaHVZRU5abG1XaQ?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
     },
     {
       "keyword": "메모리 가격 하락",
@@ -110,6 +120,17 @@
       "severity": "warn",
       "signals": [
         "하락"
+      ]
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-28",
+      "title": "iM증권 \"삼성전자 목표주가 하향, 데이터센터 투자 지연에 2028년 메모리 가격 하락\" - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYi1fV2lOUF90MTAzakpCZktmMzVTYkJuV0xiT1BOTWVhUTNMcjNwMmx3NHNhdXRHV2lKd1QtVEZ3SkMwVVpSREk1LVNZREVDUUFJeFU4WFdhS0JKTDE5RkxGOGpsZkZ4bjJvQzRPNS16bzQ?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락",
+        "지연"
       ]
     }
   ],
