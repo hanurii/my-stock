@@ -1,7 +1,7 @@
 {
   "code": "088130",
   "name": "동아엘텍",
-  "last_checked": "2026-12-30T12:18:05.441+09:00",
+  "last_checked": "2026-12-30T19:21:03.493+09:00",
   "metrics": [
     {
       "id": "no_capital_issuance",
@@ -76,13 +76,32 @@
       "type": "per_value_zone",
       "title": "✅ PER 본격 저평가 3.5배 이하",
       "message": "현재 1.83배 — 매수 시그널 (분할 진입 검토 권장)"
+    },
+    {
+      "severity": "info",
+      "type": "news_keyword_hit",
+      "title": "매수 시그널 키워드 매칭 뉴스 1건 (관찰 신호 0건 — 키워드 단순 매칭만)",
+      "message": "매수 시그널 모니터링 키워드 기준 최근 7일 매칭. 호재 명시 phrase로 등록되어 있으나 본문 직접 확인 권장."
     }
   ],
-  "news_hits": [],
+  "news_hits": [
+    {
+      "keyword": "선익시스템 OLED 수주",
+      "date": "2026-12-30",
+      "title": "선익시스템, 차세대 태양전지 장비 수주…OLED 넘어 사업 다각화 - 메가경제",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNeE4xeHJwWmU3LXVCc0hmaVNBc0xOQW02UjJfRmJCNUduZy1IZjFQb3ZVUU51emhPdzlzRVp5NjBMazZad2dJa0xRZjRpeTFfRGc5R2YyTWhINTFTeHFNQVgtQ19CZDJvZENNSmZKLVJDZ9IBckFVX3lxTFBNeE4xeHJwWmU3LXVCc0hmaVNBc0xOQW02UjJfRmJCNUduZy1IZjFQb3ZVUU51emhPdzlzRVp5NjBMazZad2dJa0xRZjRpeTFfRGc5R2YyTWhINTFTeHFNQVgtQ19CZDJvZENNSmZKLVJDZw?oc=5",
+      "severity": "info",
+      "signals": []
+    }
+  ],
   "sources": [
     {
       "label": "PER/PEG/PBR 스코어",
       "ref": "public/data/growth-watchlist.json"
+    },
+    {
+      "label": "뉴스 RSS",
+      "ref": "news.google.com/rss (7일)"
     }
   ]
 }
