@@ -1,13 +1,13 @@
 {
   "code": "005930",
   "name": "삼성전자",
-  "last_checked": "2026-12-30T02:00:10.210+09:00",
+  "last_checked": "2026-12-30T12:16:38.091+09:00",
   "metrics": [
     {
       "id": "per",
       "label": "PER",
-      "value": 27.31,
-      "display": "27.31배",
+      "value": 26.62,
+      "display": "26.62배",
       "threshold": "35배 돌파",
       "hit": false,
       "tone": "good"
@@ -89,7 +89,7 @@
     {
       "severity": "warn",
       "type": "news_keyword_hit",
-      "title": "리스크 키워드 매칭 뉴스 5건 (관찰 신호 4건 포함)",
+      "title": "리스크 키워드 매칭 뉴스 7건 (관찰 신호 6건 포함)",
       "message": "매도 신호 모니터링 키워드 기준 최근 7일 매칭. 키워드 매칭만으로는 호재·악재 구분이 어려우므로 제목·본문 직접 확인 필요."
     }
   ],
@@ -101,6 +101,47 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8td3dTeWlWTU03WXdhalRIVm9kWHR1WjRTRURkV3IyUU5XLTd4bi13c0dRTlY1bFR4Vl9ZQndEQVp2SHpmYnNld0lmQkVUbzY2Tmk1c0VOSXUtdTh5andwSHJlWEJpdS13?oc=5",
       "severity": "info",
       "signals": []
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-30",
+      "title": "\"내년 1분기 낸드 가격 하락\" 잇따르는 메모리 고점론 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzdTcVRYakV6TW80cnJCRzU0OTJ6NTdkZUdFalpRUFE4SzE0RVBRLXhUX3dsSXdfMGN5U1Mwb3A3aTV3aUNReDQwSnp0Z1pveUZIVVpoV05kWVUxOFljSVJrcl9kMHlGWElja09FbFd2VTVrMm1kUVpBcWJuMTJ3empDZw?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-29",
+      "title": "삼성전자, 메모리 가격 하락에도 실적 자신감…약세론 선반영 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fWkk1Z05tN3RTOVVSSnN3NWdydkRlWURoZFFYQUpVdDdEYk9hSzY3RmxfUWdnY0FhRHVRX0JVUkRKYXJkSllaSnllV21RYUFoMkhlcXdGLUVxdw?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락",
+        "약세"
+      ]
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-30",
+      "title": "메모리 가격 상승 '속도'가 꺾였다…마이크론 7일째 하락, 폐장일 반도체 시험대 - ISSUE ON (이슈온)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aSlc2bUNSY0VfUkEtalVrMlVIWjlhYmdBZWRkTE9pdTdYQnVFdWNCZ0F5cGRUWkJPc1RybURQcXNuRmhXVE5tRENtMWNORHEyX2hpOU12SkZEMXpVZEZWREktMmdtME0tbjF3?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
+    },
+    {
+      "keyword": "메모리 가격 하락",
+      "date": "2026-12-29",
+      "title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xOUprUW51WVBxMXpIaUZ2cW1SWGg4ZDFKUWYxQlQ2Vk05VUw2SVFvWGZUdTk3cTYwVFoyVmlYcVVndDlvNS03UkJxMVVGVUNVS1M3U00tN3FBSUXSAWBBVV95cUxOZ3JnaUxRQ0N2UHREOUl0cXMtdDJoYzdQeW5iVmZ4d2dVYWF5RmctU3RDNnhCZTJxU2JjdnhTYlZOZ3RMYi1PdmR3SlRVWDlNZ095aFdRMldLZHJUSnNLTk0?oc=5",
+      "severity": "warn",
+      "signals": [
+        "하락"
+      ]
     },
     {
       "keyword": "메모리 가격 하락",
@@ -116,31 +157,10 @@
       "keyword": "메모리 가격 하락",
       "date": "2026-12-27",
       "title": "SK하이닉스, 다운사이클 선반영에 주주환원 기대감까지…\"메모리 가격 하락해도 낙폭 제한적\" - 프라임경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EWkxXR1JJakNUbW5Cel9GZjZMbnVGWHVPbEViMG40WWctNTA0WmJUVEd6RFRtU3VTMVdrREs2Z0JrTHZQZVVkbFJuaTdRUUtBbFpWQ2FDbTk1Yk5mSk45MVNlaHVZRU5abG1XaQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FdVNrd2RSaVNTVFN1NUFQWGpHTzJIck9QWk1xZUkwaTlwOFpmaTdvWnlDTWFKLUZBRi1PRDRtSjhST2JPRjFJOTU1cDZOYlAwTUJaOTM0ZnQ4ZWw1RXJ0MUJOOVQtWC1tTXRJd0YxZ2ExQQ?oc=5",
       "severity": "warn",
       "signals": [
         "하락"
-      ]
-    },
-    {
-      "keyword": "메모리 가격 하락",
-      "date": "2026-12-23",
-      "title": "서버용 DDR5 메모리 현물가격, 고점 대비 40% 하락 - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSUsxYmRGdHZDOG9pay1kRVdwTmgtNE9rYU1Ta01HLTVlc2FpanBENktyM0tWREtkZVhFMXF3ZDR4YktfTUFsdGI4ZzZWYlV6RlpmUHBn?oc=5",
-      "severity": "warn",
-      "signals": [
-        "하락"
-      ]
-    },
-    {
-      "keyword": "메모리 가격 하락",
-      "date": "2026-12-28",
-      "title": "iM증권 \"삼성전자 목표주가 하향, 데이터센터 투자 지연에 2028년 메모리 가격 하락 전망\" - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYi1fV2lOUF90MTAzakpCZktmMzVTYkJuV0xiT1BOTWVhUTNMcjNwMmx3NHNhdXRHV2lKd1QtVEZ3SkMwVVpSREk1LVNZREVDUUFJeFU4WFdhS0JKTDE5RkxGOGpsZkZ4bjJvQzRPNS16bzQ?oc=5",
-      "severity": "warn",
-      "signals": [
-        "하락",
-        "지연"
       ]
     }
   ],
